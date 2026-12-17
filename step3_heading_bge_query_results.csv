@@ -1,0 +1,101 @@
+strategy,aggregation,query_id,question,expected_doc_id,rank,reciprocal_rank,recall_at_1,recall_at_5,top5_documents
+Fixed,max,Q001,What is ROS 2 and what is its main purpose?,ROS2_0001,5,0.2,0,1,ROS2_0008 | ROS2_0023 | ROS2_0014 | ROS2_0029 | ROS2_0001
+Fixed,top3_mean,Q001,What is ROS 2 and what is its main purpose?,ROS2_0001,5,0.2,0,1,ROS2_0008 | ROS2_0014 | ROS2_0023 | ROS2_0094 | ROS2_0001
+Fixed,max,Q002,What are the main concepts of ROS 2?,ROS2_0003,4,0.25,0,1,ROS2_0008 | ROS2_0020 | ROS2_0014 | ROS2_0003 | ROS2_0018
+Fixed,top3_mean,Q002,What are the main concepts of ROS 2?,ROS2_0003,4,0.25,0,1,ROS2_0008 | ROS2_0020 | ROS2_0014 | ROS2_0003 | ROS2_0004
+Fixed,max,Q003,What is a ROS 2 node?,ROS2_0008,1,1.0,1,1,ROS2_0008 | ROS2_0015 | ROS2_0023 | ROS2_0029 | ROS2_0014
+Fixed,top3_mean,Q003,What is a ROS 2 node?,ROS2_0008,1,1.0,1,1,ROS2_0008 | ROS2_0014 | ROS2_0015 | ROS2_0094 | ROS2_0011
+Fixed,max,Q004,How do ROS 2 nodes communicate using topics?,ROS2_0018,1,1.0,1,1,ROS2_0018 | ROS2_0015 | ROS2_0019 | ROS2_0012 | ROS2_0008
+Fixed,top3_mean,Q004,How do ROS 2 nodes communicate using topics?,ROS2_0018,6,0.16666666666666666,0,0,ROS2_0008 | ROS2_0019 | ROS2_0012 | ROS2_0015 | ROS2_0011
+Fixed,max,Q005,What is the purpose of ROS 2 services?,ROS2_0017,1,1.0,1,1,ROS2_0017 | ROS2_0023 | ROS2_0008 | ROS2_0029 | ROS2_0027
+Fixed,top3_mean,Q005,What is the purpose of ROS 2 services?,ROS2_0017,17,0.058823529411764705,0,0,ROS2_0008 | ROS2_0014 | ROS2_0023 | ROS2_0027 | ROS2_0094
+Fixed,max,Q006,How do ROS 2 actions work?,ROS2_0009,1,1.0,1,1,ROS2_0009 | ROS2_0014 | ROS2_0061 | ROS2_0008 | ROS2_0025
+Fixed,top3_mean,Q006,How do ROS 2 actions work?,ROS2_0009,3,0.3333333333333333,0,1,ROS2_0014 | ROS2_0008 | ROS2_0009 | ROS2_0061 | ROS2_0011
+Fixed,max,Q007,What is the ROS 2 client library?,ROS2_0010,1,1.0,1,1,ROS2_0010 | ROS2_0006 | ROS2_0034 | ROS2_0008 | ROS2_0023
+Fixed,top3_mean,Q007,What is the ROS 2 client library?,ROS2_0010,1,1.0,1,1,ROS2_0010 | ROS2_0008 | ROS2_0006 | ROS2_0094 | ROS2_0034
+Fixed,max,Q008,What is DDS in ROS 2?,ROS2_0007,6,0.16666666666666666,0,0,ROS2_0023 | ROS2_0094 | ROS2_0029 | ROS2_0024 | ROS2_0099
+Fixed,top3_mean,Q008,What is DDS in ROS 2?,ROS2_0007,11,0.09090909090909091,0,0,ROS2_0094 | ROS2_0023 | ROS2_0099 | ROS2_0095 | ROS2_0029
+Fixed,max,Q009,How does ROS 2 support different middleware implementations?,ROS2_0007,1,1.0,1,1,ROS2_0007 | ROS2_0094 | ROS2_0001 | ROS2_0023 | ROS2_0093
+Fixed,top3_mean,Q009,How does ROS 2 support different middleware implementations?,ROS2_0007,6,0.16666666666666666,0,0,ROS2_0094 | ROS2_0023 | ROS2_0008 | ROS2_0100 | ROS2_0006
+Fixed,max,Q010,What is the ROS 2 build system?,ROS2_0005,1,1.0,1,1,ROS2_0005 | ROS2_0008 | ROS2_0023 | ROS2_0041 | ROS2_0082
+Fixed,top3_mean,Q010,What is the ROS 2 build system?,ROS2_0005,50,0.02,0,0,ROS2_0008 | ROS2_0014 | ROS2_0082 | ROS2_0085 | ROS2_0089
+Fixed,max,Q011,What is colcon used for in ROS 2?,ROS2_0005,24,0.041666666666666664,0,0,ROS2_0090 | ROS2_0052 | ROS2_0047 | ROS2_0059 | ROS2_0023
+Fixed,top3_mean,Q011,What is colcon used for in ROS 2?,ROS2_0005,65,0.015384615384615385,0,0,ROS2_0090 | ROS2_0094 | ROS2_0052 | ROS2_0014 | ROS2_0059
+Fixed,max,Q012,How can a ROS 2 package be built?,ROS2_0005,1,1.0,1,1,ROS2_0005 | ROS2_0082 | ROS2_0044 | ROS2_0089 | ROS2_0090
+Fixed,top3_mean,Q012,How can a ROS 2 package be built?,ROS2_0005,36,0.027777777777777776,0,0,ROS2_0082 | ROS2_0085 | ROS2_0084 | ROS2_0039 | ROS2_0089
+Fixed,max,Q013,What is the purpose of launch files?,ROS2_0014,3,0.3333333333333333,0,1,ROS2_0049 | ROS2_0046 | ROS2_0014 | ROS2_0055 | ROS2_0044
+Fixed,top3_mean,Q013,What is the purpose of launch files?,ROS2_0014,2,0.5,0,1,ROS2_0049 | ROS2_0014 | ROS2_0055 | ROS2_0046 | ROS2_0050
+Fixed,max,Q014,How are parameters used in ROS 2?,ROS2_0016,1,1.0,1,1,ROS2_0016 | ROS2_0079 | ROS2_0058 | ROS2_0062 | ROS2_0061
+Fixed,top3_mean,Q014,How are parameters used in ROS 2?,ROS2_0016,1,1.0,1,1,ROS2_0016 | ROS2_0058 | ROS2_0079 | ROS2_0055 | ROS2_0062
+Fixed,max,Q015,What is Quality of Service in ROS 2?,ROS2_0027,1,1.0,1,1,ROS2_0027 | ROS2_0017 | ROS2_0008 | ROS2_0023 | ROS2_0063
+Fixed,top3_mean,Q015,What is Quality of Service in ROS 2?,ROS2_0027,1,1.0,1,1,ROS2_0027 | ROS2_0008 | ROS2_0063 | ROS2_0018 | ROS2_0019
+Fixed,max,Q016,What are QoS reliability policies?,ROS2_0027,1,1.0,1,1,ROS2_0027 | ROS2_0063 | ROS2_0043 | ROS2_0056 | ROS2_0019
+Fixed,top3_mean,Q016,What are QoS reliability policies?,ROS2_0027,1,1.0,1,1,ROS2_0027 | ROS2_0063 | ROS2_0043 | ROS2_0025 | ROS2_0077
+Fixed,max,Q017,What are QoS durability policies?,ROS2_0027,1,1.0,1,1,ROS2_0027 | ROS2_0063 | ROS2_0043 | ROS2_0025 | ROS2_0056
+Fixed,top3_mean,Q017,What are QoS durability policies?,ROS2_0027,1,1.0,1,1,ROS2_0027 | ROS2_0063 | ROS2_0043 | ROS2_0025 | ROS2_0041
+Fixed,max,Q018,How does ROS 2 handle discovery between nodes?,ROS2_0012,1,1.0,1,1,ROS2_0012 | ROS2_0015 | ROS2_0011 | ROS2_0021 | ROS2_0008
+Fixed,top3_mean,Q018,How does ROS 2 handle discovery between nodes?,ROS2_0012,1,1.0,1,1,ROS2_0012 | ROS2_0008 | ROS2_0011 | ROS2_0014 | ROS2_0015
+Fixed,max,Q019,What is the ROS 2 graph?,ROS2_0008,1,1.0,1,1,ROS2_0008 | ROS2_0015 | ROS2_0029 | ROS2_0023 | ROS2_0018
+Fixed,top3_mean,Q019,What is the ROS 2 graph?,ROS2_0008,1,1.0,1,1,ROS2_0008 | ROS2_0014 | ROS2_0020 | ROS2_0002 | ROS2_0018
+Fixed,max,Q020,What is a ROS 2 executor?,ROS2_0025,1,1.0,1,1,ROS2_0025 | ROS2_0077 | ROS2_0014 | ROS2_0008 | ROS2_0021
+Fixed,top3_mean,Q020,What is a ROS 2 executor?,ROS2_0025,1,1.0,1,1,ROS2_0025 | ROS2_0077 | ROS2_0014 | ROS2_0008 | ROS2_0021
+Fixed,max,Q021,What is callback execution in ROS 2?,ROS2_0025,2,0.5,0,1,ROS2_0077 | ROS2_0025 | ROS2_0009 | ROS2_0046 | ROS2_0059
+Fixed,top3_mean,Q021,What is callback execution in ROS 2?,ROS2_0025,5,0.2,0,1,ROS2_0077 | ROS2_0046 | ROS2_0014 | ROS2_0059 | ROS2_0025
+Fixed,max,Q022,What is the purpose of the ROS 2 parameter server?,ROS2_0016,2,0.5,0,1,ROS2_0058 | ROS2_0016 | ROS2_0027 | ROS2_0023 | ROS2_0018
+Fixed,top3_mean,Q022,What is the purpose of the ROS 2 parameter server?,ROS2_0016,4,0.25,0,1,ROS2_0058 | ROS2_0008 | ROS2_0014 | ROS2_0016 | ROS2_0027
+Fixed,max,Q023,What is the ROS 2 interface definition language?,ROS2_0006,4,0.25,0,1,ROS2_0013 | ROS2_0008 | ROS2_0054 | ROS2_0006 | ROS2_0019
+Fixed,top3_mean,Q023,What is the ROS 2 interface definition language?,ROS2_0006,3,0.3333333333333333,0,1,ROS2_0008 | ROS2_0019 | ROS2_0006 | ROS2_0010 | ROS2_0014
+Fixed,max,Q024,How are messages defined in ROS 2?,ROS2_0006,9,0.1111111111111111,0,0,ROS2_0013 | ROS2_0054 | ROS2_0017 | ROS2_0008 | ROS2_0026
+Fixed,top3_mean,Q024,How are messages defined in ROS 2?,ROS2_0006,11,0.09090909090909091,0,0,ROS2_0008 | ROS2_0013 | ROS2_0018 | ROS2_0026 | ROS2_0054
+Fixed,max,Q025,"What are the differences between topics, services and actions?",ROS2_0008,44,0.022727272727272728,0,0,ROS2_0019 | ROS2_0013 | ROS2_0018 | ROS2_0017 | ROS2_0054
+Fixed,top3_mean,Q025,"What are the differences between topics, services and actions?",ROS2_0008,33,0.030303030303030304,0,0,ROS2_0019 | ROS2_0009 | ROS2_0017 | ROS2_0013 | ROS2_0003
+Heading-aware,max,Q001,What is ROS 2 and what is its main purpose?,ROS2_0001,2,0.5,0,1,ROS2_0008 | ROS2_0001 | ROS2_0006 | ROS2_0023 | ROS2_0033
+Heading-aware,top3_mean,Q001,What is ROS 2 and what is its main purpose?,ROS2_0001,2,0.5,0,1,ROS2_0008 | ROS2_0001 | ROS2_0006 | ROS2_0029 | ROS2_0011
+Heading-aware,max,Q002,What are the main concepts of ROS 2?,ROS2_0003,6,0.16666666666666666,0,0,ROS2_0008 | ROS2_0018 | ROS2_0033 | ROS2_0001 | ROS2_0020
+Heading-aware,top3_mean,Q002,What are the main concepts of ROS 2?,ROS2_0003,4,0.25,0,1,ROS2_0008 | ROS2_0020 | ROS2_0001 | ROS2_0003 | ROS2_0033
+Heading-aware,max,Q003,What is a ROS 2 node?,ROS2_0008,1,1.0,1,1,ROS2_0008 | ROS2_0015 | ROS2_0029 | ROS2_0021 | ROS2_0011
+Heading-aware,top3_mean,Q003,What is a ROS 2 node?,ROS2_0008,1,1.0,1,1,ROS2_0008 | ROS2_0015 | ROS2_0029 | ROS2_0071 | ROS2_0011
+Heading-aware,max,Q004,How do ROS 2 nodes communicate using topics?,ROS2_0018,1,1.0,1,1,ROS2_0018 | ROS2_0015 | ROS2_0088 | ROS2_0008 | ROS2_0091
+Heading-aware,top3_mean,Q004,How do ROS 2 nodes communicate using topics?,ROS2_0018,2,0.5,0,1,ROS2_0008 | ROS2_0018 | ROS2_0019 | ROS2_0015 | ROS2_0080
+Heading-aware,max,Q005,What is the purpose of ROS 2 services?,ROS2_0017,1,1.0,1,1,ROS2_0017 | ROS2_0029 | ROS2_0006 | ROS2_0023 | ROS2_0008
+Heading-aware,top3_mean,Q005,What is the purpose of ROS 2 services?,ROS2_0017,1,1.0,1,1,ROS2_0017 | ROS2_0008 | ROS2_0029 | ROS2_0006 | ROS2_0001
+Heading-aware,max,Q006,How do ROS 2 actions work?,ROS2_0009,1,1.0,1,1,ROS2_0009 | ROS2_0061 | ROS2_0008 | ROS2_0011 | ROS2_0014
+Heading-aware,top3_mean,Q006,How do ROS 2 actions work?,ROS2_0009,2,0.5,0,1,ROS2_0008 | ROS2_0009 | ROS2_0011 | ROS2_0014 | ROS2_0001
+Heading-aware,max,Q007,What is the ROS 2 client library?,ROS2_0010,1,1.0,1,1,ROS2_0010 | ROS2_0006 | ROS2_0034 | ROS2_0023 | ROS2_0008
+Heading-aware,top3_mean,Q007,What is the ROS 2 client library?,ROS2_0010,1,1.0,1,1,ROS2_0010 | ROS2_0006 | ROS2_0008 | ROS2_0034 | ROS2_0001
+Heading-aware,max,Q008,What is DDS in ROS 2?,ROS2_0007,8,0.125,0,0,ROS2_0029 | ROS2_0023 | ROS2_0090 | ROS2_0094 | ROS2_0099
+Heading-aware,top3_mean,Q008,What is DDS in ROS 2?,ROS2_0007,8,0.125,0,0,ROS2_0094 | ROS2_0023 | ROS2_0095 | ROS2_0029 | ROS2_0090
+Heading-aware,max,Q009,How does ROS 2 support different middleware implementations?,ROS2_0007,1,1.0,1,1,ROS2_0007 | ROS2_0023 | ROS2_0081 | ROS2_0088 | ROS2_0089
+Heading-aware,top3_mean,Q009,How does ROS 2 support different middleware implementations?,ROS2_0007,1,1.0,1,1,ROS2_0007 | ROS2_0023 | ROS2_0081 | ROS2_0094 | ROS2_0006
+Heading-aware,max,Q010,What is the ROS 2 build system?,ROS2_0005,1,1.0,1,1,ROS2_0005 | ROS2_0082 | ROS2_0001 | ROS2_0008 | ROS2_0041
+Heading-aware,top3_mean,Q010,What is the ROS 2 build system?,ROS2_0005,4,0.25,0,1,ROS2_0008 | ROS2_0082 | ROS2_0001 | ROS2_0005 | ROS2_0041
+Heading-aware,max,Q011,What is colcon used for in ROS 2?,ROS2_0005,1,1.0,1,1,ROS2_0005 | ROS2_0090 | ROS2_0078 | ROS2_0088 | ROS2_0091
+Heading-aware,top3_mean,Q011,What is colcon used for in ROS 2?,ROS2_0005,18,0.05555555555555555,0,0,ROS2_0090 | ROS2_0078 | ROS2_0094 | ROS2_0023 | ROS2_0088
+Heading-aware,max,Q012,How can a ROS 2 package be built?,ROS2_0005,1,1.0,1,1,ROS2_0005 | ROS2_0044 | ROS2_0039 | ROS2_0082 | ROS2_0093
+Heading-aware,top3_mean,Q012,How can a ROS 2 package be built?,ROS2_0005,18,0.05555555555555555,0,0,ROS2_0044 | ROS2_0082 | ROS2_0089 | ROS2_0088 | ROS2_0038
+Heading-aware,max,Q013,What is the purpose of launch files?,ROS2_0014,4,0.25,0,1,ROS2_0033 | ROS2_0049 | ROS2_0055 | ROS2_0014 | ROS2_0046
+Heading-aware,top3_mean,Q013,What is the purpose of launch files?,ROS2_0014,3,0.3333333333333333,0,1,ROS2_0055 | ROS2_0049 | ROS2_0014 | ROS2_0050 | ROS2_0046
+Heading-aware,max,Q014,How are parameters used in ROS 2?,ROS2_0016,1,1.0,1,1,ROS2_0016 | ROS2_0079 | ROS2_0058 | ROS2_0062 | ROS2_0027
+Heading-aware,top3_mean,Q014,How are parameters used in ROS 2?,ROS2_0016,1,1.0,1,1,ROS2_0016 | ROS2_0079 | ROS2_0058 | ROS2_0062 | ROS2_0061
+Heading-aware,max,Q015,What is Quality of Service in ROS 2?,ROS2_0027,1,1.0,1,1,ROS2_0027 | ROS2_0017 | ROS2_0031 | ROS2_0013 | ROS2_0019
+Heading-aware,top3_mean,Q015,What is Quality of Service in ROS 2?,ROS2_0027,1,1.0,1,1,ROS2_0027 | ROS2_0017 | ROS2_0013 | ROS2_0008 | ROS2_0029
+Heading-aware,max,Q016,What are QoS reliability policies?,ROS2_0027,1,1.0,1,1,ROS2_0027 | ROS2_0063 | ROS2_0043 | ROS2_0025 | ROS2_0091
+Heading-aware,top3_mean,Q016,What are QoS reliability policies?,ROS2_0027,1,1.0,1,1,ROS2_0027 | ROS2_0063 | ROS2_0043 | ROS2_0025 | ROS2_0091
+Heading-aware,max,Q017,What are QoS durability policies?,ROS2_0027,1,1.0,1,1,ROS2_0027 | ROS2_0063 | ROS2_0090 | ROS2_0088 | ROS2_0091
+Heading-aware,top3_mean,Q017,What are QoS durability policies?,ROS2_0027,1,1.0,1,1,ROS2_0027 | ROS2_0063 | ROS2_0025 | ROS2_0091 | ROS2_0043
+Heading-aware,max,Q018,How does ROS 2 handle discovery between nodes?,ROS2_0012,1,1.0,1,1,ROS2_0012 | ROS2_0011 | ROS2_0015 | ROS2_0021 | ROS2_0008
+Heading-aware,top3_mean,Q018,How does ROS 2 handle discovery between nodes?,ROS2_0012,1,1.0,1,1,ROS2_0012 | ROS2_0008 | ROS2_0011 | ROS2_0015 | ROS2_0046
+Heading-aware,max,Q019,What is the ROS 2 graph?,ROS2_0008,1,1.0,1,1,ROS2_0008 | ROS2_0001 | ROS2_0015 | ROS2_0029 | ROS2_0031
+Heading-aware,top3_mean,Q019,What is the ROS 2 graph?,ROS2_0008,1,1.0,1,1,ROS2_0008 | ROS2_0001 | ROS2_0080 | ROS2_0029 | ROS2_0006
+Heading-aware,max,Q020,What is a ROS 2 executor?,ROS2_0025,1,1.0,1,1,ROS2_0025 | ROS2_0077 | ROS2_0059 | ROS2_0011 | ROS2_0017
+Heading-aware,top3_mean,Q020,What is a ROS 2 executor?,ROS2_0025,1,1.0,1,1,ROS2_0025 | ROS2_0077 | ROS2_0008 | ROS2_0059 | ROS2_0011
+Heading-aware,max,Q021,What is callback execution in ROS 2?,ROS2_0025,3,0.3333333333333333,0,1,ROS2_0077 | ROS2_0059 | ROS2_0025 | ROS2_0046 | ROS2_0053
+Heading-aware,top3_mean,Q021,What is callback execution in ROS 2?,ROS2_0025,4,0.25,0,1,ROS2_0077 | ROS2_0059 | ROS2_0046 | ROS2_0025 | ROS2_0016
+Heading-aware,max,Q022,What is the purpose of the ROS 2 parameter server?,ROS2_0016,2,0.5,0,1,ROS2_0058 | ROS2_0016 | ROS2_0027 | ROS2_0079 | ROS2_0023
+Heading-aware,top3_mean,Q022,What is the purpose of the ROS 2 parameter server?,ROS2_0016,2,0.5,0,1,ROS2_0058 | ROS2_0016 | ROS2_0079 | ROS2_0008 | ROS2_0027
+Heading-aware,max,Q023,What is the ROS 2 interface definition language?,ROS2_0006,1,1.0,1,1,ROS2_0006 | ROS2_0013 | ROS2_0034 | ROS2_0054 | ROS2_0019
+Heading-aware,top3_mean,Q023,What is the ROS 2 interface definition language?,ROS2_0006,1,1.0,1,1,ROS2_0006 | ROS2_0008 | ROS2_0054 | ROS2_0013 | ROS2_0019
+Heading-aware,max,Q024,How are messages defined in ROS 2?,ROS2_0006,10,0.1,0,0,ROS2_0013 | ROS2_0017 | ROS2_0008 | ROS2_0031 | ROS2_0054
+Heading-aware,top3_mean,Q024,How are messages defined in ROS 2?,ROS2_0006,6,0.16666666666666666,0,0,ROS2_0013 | ROS2_0008 | ROS2_0017 | ROS2_0018 | ROS2_0054
+Heading-aware,max,Q025,"What are the differences between topics, services and actions?",ROS2_0008,40,0.025,0,0,ROS2_0019 | ROS2_0013 | ROS2_0018 | ROS2_0033 | ROS2_0054
+Heading-aware,top3_mean,Q025,"What are the differences between topics, services and actions?",ROS2_0008,25,0.04,0,0,ROS2_0019 | ROS2_0013 | ROS2_0009 | ROS2_0017 | ROS2_0054
