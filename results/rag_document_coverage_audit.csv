@@ -1,0 +1,26 @@
+query_id,question,expected_title,expected_document_rank,in_top_5,in_top_10,top_3_retrieved_titles
+Q001,What is ROS 2 and what is its main purpose?,About ROS,5,True,True,Basic Concepts | Different ROS 2 middleware vendors | Launch
+Q002,What are the main concepts of ROS 2?,Concepts,4,True,True,Basic Concepts | Intermediate Concepts | Launch
+Q003,What is a ROS 2 node?,Basic Concepts,1,True,True,Basic Concepts | Nodes | Different ROS 2 middleware vendors
+Q004,How do ROS 2 nodes communicate using topics?,Topics,1,True,True,"Topics | Nodes | Interfaces (topics, services, actions)"
+Q005,What is the purpose of ROS 2 services?,Services,1,True,True,Services | Different ROS 2 middleware vendors | Basic Concepts
+Q006,How do ROS 2 actions work?,Actions,1,True,True,Actions | Launch | Migrating Scripts
+Q007,What is the ROS 2 client library?,Client libraries,1,True,True,Client libraries | Internal ROS 2 interfaces | Glossary
+Q008,What is DDS in ROS 2?,ROS 2 middleware implementations,6,False,True,Different ROS 2 middleware vendors | RMW implementations | ROS 2 Security
+Q009,How does ROS 2 support different middleware implementations?,ROS 2 middleware implementations,1,True,True,ROS 2 middleware implementations | RMW implementations | About ROS
+Q010,What is the ROS 2 build system?,The build system,1,True,True,The build system | Basic Concepts | Different ROS 2 middleware vendors
+Q011,What is colcon used for in ROS 2?,The build system,30,False,False,Windows (source) | Migrating a C++ Package Example | Installation troubleshooting
+Q012,How can a ROS 2 package be built?,The build system,1,True,True,The build system | Installation | Developing a ROS 2 package
+Q013,What is the purpose of launch files?,Launch,5,True,True,"Using XML, YAML, and Python for ROS 2 Launch Files | Getting Backtraces in ROS 2 | Launch"
+Q014,How are parameters used in ROS 2?,Parameters,1,True,True,Parameters | Using the ros2 param command-line tool | Migrating Parameters
+Q015,What is Quality of Service in ROS 2?,Quality of Service settings,1,True,True,Quality of Service settings | Services | Basic Concepts
+Q016,What are QoS reliability policies?,Quality of Service settings,1,True,True,Quality of Service settings | rosbag2: Overriding QoS Policies
+Q017,What are QoS durability policies?,Quality of Service settings,1,True,True,Quality of Service settings | rosbag2: Overriding QoS Policies
+Q018,How does ROS 2 handle discovery between nodes?,Discovery,1,True,True,Discovery | Nodes | Introspection with command line tools
+Q019,What is the ROS 2 graph?,Basic Concepts,1,True,True,Basic Concepts | Nodes | ROS 2 Security
+Q020,What is a ROS 2 executor?,Executors,1,True,True,Executors | Using Callback Groups | Launch
+Q021,What is callback execution in ROS 2?,Executors,3,True,True,Using Callback Groups | Executors | Actions
+Q022,What is the purpose of the ROS 2 parameter server?,Parameters,2,True,True,Migrating Parameters | Parameters | Quality of Service settings
+Q023,What is the ROS 2 interface definition language?,Internal ROS 2 interfaces,4,True,True,Interfaces | Basic Concepts | Migrating Interfaces
+Q024,How are messages defined in ROS 2?,Internal ROS 2 interfaces,10,False,True,Interfaces | Migrating Interfaces | Services
+Q025,"What are the differences between topics, services and actions?",Basic Concepts,111,False,False,"Interfaces (topics, services, actions) | Interfaces | Topics"
