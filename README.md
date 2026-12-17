@@ -92,7 +92,8 @@ https://docs.ros.org/en/humble/
 
 ## GitHub Repository
 
-The public repository URL will be added after the repository has been created and its uploaded contents verified.
+The public GitHub repository is available at:
+https://github.com/sureshsaripalle2004/ROS2-Domain-RAG-Retrieval-Study
 
 ## Research Integrity
 
