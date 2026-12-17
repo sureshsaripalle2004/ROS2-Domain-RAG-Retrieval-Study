@@ -1,4 +1,0 @@
-Model: BAAI/bge-small-en-v1.5
-Chunking: Fixed
-Embedding dimension: 384
-Normalized: True
