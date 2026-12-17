@@ -1,9 +1,0 @@
-Model: BAAI/bge-small-en-v1.5
-Documents: 100
-Chunks: 806
-Dimension: 384
-Data type: float32
-Normalized: True
-Device: CPU
-Batch size: 16
-Chunking: Heading-aware
